@@ -21,6 +21,7 @@ Atualmente sou estudante do **4º período de Gestão da Tecnologia da Informaç
 * **[html-css-exercicios](https://github.com/GrazielleMouraDeSouza/html-css-exercicios):** Meus projetos visuais iniciais como páginas de tributo, blogs e clones de layouts responsivos.
 * **[javascript-exercicios](https://github.com/GrazielleMouraDeSouza/javascript-exercicios):** Minha central de estudos focada em lógica de programação, funções e regras de negócio.
 * **[banco-nodejs](https://github.com/GrazielleMouradeSouza/banco-nodejs):** Projeto de banco desenvolvido em Node.js, com criação de contas, consulta de saldo, depósitos e saques utilizando arquivo para armazenamento dos dados.
+* - [**react_native**](https://github.com/GrazielleMouradeSouza/react_native): Calculadora mobile desenvolvida em React Native e Expo para praticar JavaScript e desenvolvimento de aplicativos.
 
 ---
 
